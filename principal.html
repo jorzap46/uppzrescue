@@ -616,7 +616,7 @@
 		    <div class="content-section active">
 			    <h1 class="h1bien">Bienvenido...</h1>
 				<h2>Selecciona una opción, según lo que deseas hacer...</h2>
-			    <p class="paima"><img src="imagenes/logo.png" class="imglogo"></p>
+			    <p class="paima"><img src="imagenes/logo01.png" class="imglogo"></p>
 			</div>
             <div id="chat" class="content-section">
                 <div class="chat-container">
@@ -649,12 +649,17 @@
                 <h2>Etapas de las Úlceras por Presión</h2>
                 <div class="stage-card stage-1">
                     <h3>Etapa 1 - Eritema no blanqueable</h3>
-                    <p>Piel intacta con enrojecimiento que no palidece al presionar. Puede haber dolor, cambios de temperatura o consistencia.</p>
+                    <p>Piel intacta, pero con enrojecimiento que no desaparece durante >1 hora después del alivio de la presión. Puede haber dolor, cambios de temperatura o consistencia. Puede tener un aspecto diferente en pieles con pigmentación oscura. 
+Advertencia: Los cambios de color no incluyen coloración púrpura o granate; estos pueden indicar una lesión por presión en tejidos profundos.
+</p>
                     <a href="" onclick="mostrarTrata01(event);" class="btn-elegante">Tratamiento</a>
                     <div id="trata01" style="display:none;">
+                        <p>(Requiere educación del familiar) La lesión inducida por presión en estadio I no presenta tejido necrótico y, por lo tanto, no requiere desbridamiento. Se puede colocar un apósito de espuma sobre la zona para proteger los puntos de presión. Si se detecta humedad, se puede aplicar una barrera cutánea protectora sin escozor. Se recomienda la redistribución de la presión y las intervenciones de soporte para prevenir la progresión de la herida.</p>
                         <ul>
+                            
                             <li>Alivio de presión inmediato.</li>
-                            <li>Hidratación de la piel.</li>
+                            <li>Cambios posturales al menos cada 2 horas.</li>
+                            <li>Higiene e hidratación de la piel.</li>
                             <li>Vigilancia continua.</li>
                             <li>Educación al cuidador/paciente.</li>
                         </ul>
@@ -664,14 +669,16 @@
                 </div>
                 <div class="stage-card stage-2">
                     <h3>Etapa 2 - Pérdida parcial del grosor de la piel</h3>
-                    <p>Pérdida de la epidermis y/o dermis. Se presenta como úlcera superficial rojo-rosada o ampolla con suero.</p>
+                    <p>Ampolla u otra rotura en la epidermis o dermis, con pérdida parcial del espesor de la piel, con o sin infección. úlcera superficial rojo-rosada o ampolla con suero. No se observa grasa subcutánea.</p>
 					<a href="" onclick="mostrarTrata02(event);" class="btn-elegante">Tratamiento</a>
                     <div id="trata02" style="display:none;">
+                        <p>(Requiere intervención del profesional de salud y/o entrenamiento del familiar) La lesión por presión en estadio II requiere un apósito que mantenga un ambiente húmedo en la herida. El manejo del apósito depende de la cantidad de exudado. Los apósitos más comunes incluyen alginatos, hidrocoloides e hidrocelulares, que pueden usarse para un drenaje moderado. Estas heridas generalmente requieren poco desbridamiento, pero deben desbridarse hasta obtener tejido viable si el lecho de la herida muestra tejido necrótico o carga biológica.</p>
                         <ul>
                             <li>Limpieza suave con técnica aséptica según protocolo.</li>
                             <li>Mantener humedad terapéutica (apósito adecuado).</li>
                             <li>Control de exudado, dolor y maceración perilesional.</li>
                             <li>Reforzar descarga de presión + superficies.</li>
+                            <li>Control de la infección (si hubiera).</li>
                         </ul>
                         
                         <img src="imagenes/etapa2.png" class="trataima">    
@@ -679,14 +686,15 @@
                 </div>
                 <div class="stage-card stage-3">
                     <h3>Etapa 3 - Pérdida total del grosor de la piel</h3>
-                    <p>Pérdida completa del grosor de la piel con daño del tejido subcutáneo. Puede haber tunelización.</p>
+                    <p>Pérdida total de la piel, con o sin infección. Puede observarse grasa subcutánea, bordes enrollados de la herida, restos de aspecto amarillento o blanquecino y consistencia viscosa o fibrosa. Puede dar la impresión de una excavación y/o tunelización. </p>
 					<a href="" onclick="mostrarTrata03(event);" class="btn-elegante">Tratamiento</a>
                     <div id="trata03" style="display:none;">
+                        <p>(Requiere intervención del profesional de salud y/o entrenamiento del familiar) Las lesiones por presión en estadio III y IV con tejido limpio y granulante pueden tratarse con apósitos. Si es necesario, se utilizan cremas protectoras o protectores de barrera sin irritación para reducir la humedad perilesional. Las lesiones por presión en estadio III, IV o más profundo pueden requerir desbridamiento quirúrgico del tejido necrótico y, posiblemente, tratamiento de la infección. </p>
                         <ul>
-                            <li>Valorar cavidad, exudado y tejido desvitalizado.</li>
+                            <li>Valorar excavación, tunelización, exudado y tejido desvitalizado.</li>
                             <li>Apósito que controle exudado y proteja bordes.</li>
-                            <li>Escalar a equipo de heridas si disponible.</li>
-                            <li>Evaluar nutrición/proteínas y perfusión.</li>
+                            <li>Desbridamiento con equipo de heridas, si disponible.</li>
+                            <li>Favorecer la adecuada nutrición con énfasis en proteínas e hidratación.</li>                           
                         </ul>
                         
                         <img src="imagenes/etapa3.png" class="trataima">    
@@ -694,11 +702,12 @@
                 </div>
                 <div class="stage-card stage-4">
                     <h3>Etapa 4 - Pérdida total del grosor de los tejidos</h3>
-                    <p>Pérdida total con exposición de músculo, hueso o tendón. Alto riesgo de infección grave.</p>
+                    <p>Pérdida total de piel, es posible observar el tejido con fascia, músculo, tendón, ligamento, cartílago o hueso inclusive son directamente palpables, puede haber o no infección, de producirse puede comprometer la vida de la persona. Suele observarse bordes enrollados de la herida, restos de aspecto amarillento o blanquecino y consistencia viscosa o fibrosa. excavación y/o tunelización. La profundidad varía según la localización anatómica.</p>
 					<a href="" onclick="mostrarTrata04(event);" class="btn-elegante">Tratamiento</a>
                     <div id="trata04" style="display:none;">
+
                         <ul>
-                            <li>Alta prioridad clínica: riesgo de infección profunda.</li>
+                            <li>Alta prioridad clínica: riesgo de infección grave que compromete la vida de la persona.</li>
                             <li>Seguimiento especializado (médico/enfermería avanzada).</li>
                             <li>Control del dolor, exudado, olor, signos sistémicos.</li>
                             <li>Documentación estricta y reevaluación frecuente.</li>
@@ -740,12 +749,19 @@
             <div class="card">
               <h4>Paquete preventivo esencial</h4>
               <ul class="list">
-                <li><b>Valorar riesgo</b> al ingreso y periódicamente (p. ej., escala Braden).</li>
-                <li><b>Reposicionar</b> según tolerancia y riesgo (ver sección “Cambios de posición”).</li>
-                <li><b>Superficies</b> de apoyo: colchón/colchoneta antiescaras si está indicado.</li>
-                <li><b>Inspección diaria</b> de piel (sacro, talones, caderas, etc.).</li>
-                <li><b>Control de humedad</b> (incontinencia, sudor, apósitos de barrera).</li>
-                <li><b>Nutrición</b> y líquidos adecuados según evaluación.</li>
+                <li>Mantenga la cabecera de la cama a 30 grados o menos, o al nivel más bajo de elevación compatible con la condición médica del paciente, para prevenir lesiones por corte.</li>
+                <li>Reposicionar y girar a pacientes inmovilizados. Puede realizar cambios cada 2 horas en cama y cada 15 minutos en silla de ruedas.</li>
+                <li>Coloque a los pacientes con especial atención a la anatomía, la alineación postural, la distribución del peso y el apoyo de los pies.</li>
+                <li>Utilice técnicas de posicionamiento, traslado y giro para minimizar las lesiones cutáneas causadas por la fricción y las fuerzas de cizallamiento. Utilice dispositivos de elevación para el reposicionamiento, según corresponda.</li>
+                <li>Utilice dispositivos de posicionamiento para redistribuir la presión sobre las prominencias óseas.</li>
+                <li>Use protectores de talón para aliviar la presión sobre el talón. Se utilizan protectores de talón cuando la lesión se localiza en la pierna, el tobillo o el pie. Las almohadas pueden considerarse protectores de talón.</li>
+                <li>Utilice superficies de apoyo (cama y silla) para redistribuir la presión según lo indique el estado del paciente. Los pacientes con lesiones en estadio III o IV pueden optar a un colchón y una cama de hospital del grupo II. Para los pacientes que usan silla de ruedas, se prescriben cojines de asiento especiales con respaldo.</li>
+                <li>Utilice un protector/barrera cutánea para pacientes con incontinencia urinaria o fecal frecuente o pacientes con incontinencia urinaria y fecal.</li>
+                <li>Utilice un humectante para la piel para evitar la sequedad.</li>
+                <li>Evite masajear sobre prominencias óseas enrojecidas.</li>
+                <li>Para pacientes con problemas nutricionales, implementar un plan de apoyo nutricional y/o suplementación que satisfaga las necesidades del paciente y sea consistente con los objetivos generales de la terapia.</li>
+                <li>Educar al paciente y familia sobre las causas y los factores de riesgo para el desarrollo de lesiones por presión y las formas de minimizar el riesgo</li>
+            
               </ul>
             </div>
 
@@ -753,7 +769,7 @@
               <h4>Errores comunes a evitar</h4>
               <ul class="list danger">
                 <li>Masajear zonas enrojecidas (puede empeorar el daño tisular).</li>
-                <li>Arrastrar al paciente en cama (aumenta cizalla).</li>
+                <li>Arrastrar al paciente en cama (aumenta cizalla). Usa sábanas deslizantes o técnica en equipo para reducir cizalla.</li>
                 <li>Dejar talones apoyados sin descarga prolongada.</li>
                 <li>No revisar piel por “falta de tiempo”.</li>
                 <li>Usar apósitos inadecuados sin reevaluación.</li>
@@ -781,6 +797,18 @@
               </div>
             </div>
           </div>
+
+          <!---->
+          <div class="card">
+            <h4>Enlaces de Interés</h4>
+            <div class="grid three">
+              <div class="mini">
+                <b><a href='https://www.internationalguideline.com/2019' target="_blank">https://www.internationalguideline.com/2019</a></b>
+                <p>Delmore, Barbara PhD, RN, CWCN, MAPWCA, IIWCC-NYU; Deppisch, Michelle PT, CWS, FACCWS; Sylvia, Cynthia DNurs, MSc, MA, RN, CWCN; Luna-Anderson, Crystal BSN, RN, CWON, CFCN; Nie, Ann Marie MSN, RN, FNP-BC, CWOCN. Pressure Injuries in the Pediatric Population: A National Pressure Ulcer Advisory Panel White Paper. Advances in Skin & Wound Care 32(9):p 394-408, September 2019. | DOI: 10.1097/01.ASW.0000577124.58253.66 </p>
+              </div>
+              
+            </div>
+          </div>
         </article>
             </div>
 
@@ -802,24 +830,24 @@
 				        <!-- CUIDADOS -->
         <article class="panel" id="cuidados">
           <div class="panel-header">
-            <h3>Cuidados y apósitos</h3>
-            <p class="muted">Selección orientativa: depende de exudado, profundidad, tejido y piel perilesional.</p>
+            <h3>Cuidados Generales</h3>
+            <p class="muted">El enfoque general para el tratamiento de un paciente con una lesión de piel y tejidos blandos inducida por presión debe incluir lo siguiente:</p>
           </div>
 
           <div class="grid two">
             <div class="card">
               <h4>Principios básicos</h4>
               <ul class="list">
-                <li>Limpiar sin dañar tejido de granulación.</li>
-                <li>Proteger piel perilesional (evitar maceración).</li>
-                <li>Mantener humedad terapéutica (ni seco extremo ni exceso).</li>
-                <li>Controlar dolor y exudado.</li>
-                <li>Reevaluar y ajustar el plan (no “casarse” con un apósito).</li>
+                <li>Reducir o eliminar los factores contribuyentes subyacentes proporcionando redistribución de la presión con superficies de apoyo y posicionamiento adecuados.</li>
+                <li>Proporcionar un cuidado local adecuado de la herida, que puede incluir desbridamiento para pacientes con tejido necrótico, según las características de la úlcera.</li>
+                <li>Considere terapias complementarias, como la terapia de presión negativa para heridas.</li>
+                <li>Monitorear y documentar el progreso del paciente.</li>
+                <li>Brindar apoyo psicosocial adecuado.</li>
               </ul>
             </div>
 
             <div class="card">
-              <h4>Ejemplos didácticos (no prescriptivos)</h4>
+              <h4>Para la selección de apósitos, siga las indicaciones prescritas por el profesional de la salud, la selección obedecen al estado de la LPP y depende del exudado, profundidad, tejido y piel perilesional. A continuación se presentan algunas propiedades de los apósitos:</h4>
               <ul class="list">
                 <li><b>Espuma</b>: útil con exudado moderado y protección.</li>
                 <li><b>Hidrocoloide</b>: lesiones superficiales con exudado bajo (según protocolo).</li>
@@ -848,6 +876,7 @@
                 <li>Descargar talones (no apoyar directamente).</li>
                 <li>Evitar elevar demasiado cabecera si favorece deslizamiento (cizalla).</li>
                 <li>Usar almohadas/soportes para aliviar prominencias.</li>
+                
               </ul>
             </div>
 
@@ -881,6 +910,55 @@
                 <li>Deshidratación o mucosas secas</li>
               </ul>
             </div>
+            <!---->
+            <div class="card">
+              <h4>Controlar el dolor</h4>
+              <ul class="list danger">
+                <li>Hay que proporcionar alivio adecuado del dolor, ya que las lesiones inducidas por presión suelen ser bastante dolorosas.</li>
+                <li>Se deben evaluar los factores que contribuyen al dolor como: la isquemia, la infección o el deterioro de la piel circundante.
+Evaluar el inicio y progreso del dolor a través de una escala.</li>
+                <li>El objetivo es identificar el tipo y la intensidad del dolor para administrar el tratamiento adecuado. Una forma de clasificarlo es: intermitente, que se presenta al desbridar la herida; cíclico, que se presenta al cambiar el apósito, o como dolor persistente, que se presenta todo el tiempo.</li>
+                <li>Es posible usar analgésicos orales no opioides para el dolor leve. Los analgésicos opioides pueden ser necesarios para el dolor moderado a intenso. 
+Proporcionar un control adecuado del dolor antes de cambiar los apósitos y realizar el desbridamiento. </li>
+                <li>El desbridamiento exhaustivo debe realizarse en quirófano, ya que los pacientes pueden requerir sedación consciente o anestesia general para estos procedimientos invasivos.</li>
+              </ul>
+            </div>
+            <!---->
+            <div class="card">
+              <h4>Tratamiento de la infección</h4>
+              <ul class="list danger">
+                <li>Todas las úlceras abiertas están colonizadas por bacterias, pero solo las infecciones clínicamente evidentes deben abordarse con cultivo y tratamiento antibiótico.</li>
+                <li>La presencia de biopelícula bacteriana (capa delgada de microorganismos adherida a la superficie de una estructura) puede dificultar la cicatrización de la herida. En pacientes con heridas profundas, se debe evaluar la presencia de osteomielitis. 
+                </li>                
+              </ul>
+            </div>
+              <!---->
+            <div class="card">
+              <h4>Optimizar la nutrición</h4>
+              <ul class="list danger">
+                <li>Los pacientes con LPP suelen tener un estado catabólico crónico. Se debe optimizar la ingesta proteica y calórica total sobre todo si tiene lesiones por presión en estadios 3 y 4.</li>
+                <li>La ingesta nutricional debe ser evaluada por un nutricionista. Esta evaluación integral puede incluir la ingesta proteica y calórica, el estado de hidratación, la albúmina sérica y/o prealbúmina, y el recuento total de linfocitos. 
+                </li>
+                <li>Las deficiencias nutricionales deben corregirse.</li>
+                <li>Si la ingesta oral no es adecuada para asegurar suficientes calorías, proteínas, vitaminas y minerales, se recomienda la suplementación nutricional con nutrición enteral o parenteral.</li>                
+              </ul>
+            </div>
+
+              <!---->
+            <div class="card">
+              <h4>Redistribuir la presión</h4>
+              <ul class="list danger">
+                <li>Se debe proporcionar a todos los pacientes, especialmente a aquellos con heridas abiertas, una posición y un soporte adecuados para minimizar la presión tisular.</li>
+                <li>La aparición de nuevas áreas de daño cutáneo debe motivar la revisión del método y la intensidad de las medidas preventivas. 
+                </li>                
+            </div>
+            <!---->
+            <div class="card">
+              <h4>Prevenir la contaminación</h4>
+              <ul class="list danger">
+                <li>La contaminación de las heridas por orina o heces puede dificultar su cicatrización, de allí que el monitoreo del paciente durante el día sea muy importante para atenderle con prontitud y evitar complicaciones como la contaminación de las lesiones por orina o heces.</li>
+                                
+            </div>
           </div>
         </article>
             </div>
@@ -889,8 +967,8 @@
 			  <h2>Acerca de</h2>
 			  <ul>
 			  <li>Esta aplicación está diseñada específicamente para brindar asesoría y seguimiento en el cuidado de pacientes con úlceras por presión, una condición frecuente en personas con movilidad reducida o que deben estar en cama. Gracias a su enfoque especializado, permite al personal sanitario y cuidadores acceder a información clave sobre la prevención, diagnóstico y tratamiento de estas lesiones cutáneas.</li>
-			  <li>Una de las principales ventajas de la aplicación es su capacidad para ofrecer recomendaciones basadas en casos generales.A través de muestra de imágenes, la evaluación de factores de riesgo y la consulta de protocolos médicos actualizados, la herramienta contribuye en el proceso de la toma de decisiones clínicas más precisas.</li>
-              <li>En resumen, se trata de una solución tecnológica eficiente, centrada en el bienestar del paciente y en el apoyo constante al equipo de atención médica.</li>
+			  <li>Una de las principales ventajas de la aplicación es su capacidad para ofrecer recomendaciones basadas en casos generales. A través de muestra de imágenes, la evaluación de factores de riesgo y la consulta de protocolos médicos actualizados, sustentados en evidencia científica, la herramienta contribuye en el proceso de la toma de decisiones clínicas más precisas.</li>
+              <li>En resumen, se trata de una solución tecnológica eficiente, centrada en el bienestar del paciente y en el apoyo constante al equipo de atención de salud.</li>
 			  </ul>
 			  
 			 </div>
@@ -970,7 +1048,149 @@
             {palabras: ["tejido profundo", "dtpi"], respuesta: "Área púrpura o ampolla con sangre. Indica daño profundo, puede evolucionar a etapa 3-4."},
             {palabras: ["inclasificable", "estadiable"], respuesta: "Cubierta de esfacelos o escaras que impiden ver profundidad. Desbridar para clasificar."},
             {palabras: ["puede mejorar", "retroceder"], respuesta: "NO retrocede en clasificación. Etapa 4 cicatrizada sigue siendo etapa 4."},
-            {palabras: ["derivar", "especialista"], respuesta: "Derivar si no mejora en 2 semanas, etapa 4, sospecha osteomielitis o infección no controlada."}
+            {palabras: ["derivar", "especialista"], respuesta: "Derivar si no mejora en 2 semanas, etapa 4, sospecha osteomielitis o infección no controlada."},
+            {palabras: ["hacer", "tratar","etapa 1","estadio 1","grado 1"], respuesta: "Para una úlcera por presión en etapa (grado) I, el objetivo es detener el daño y prevenir que avance, ya que la piel aún está intacta."},
+            {palabras: ["hacer", "tratar","etapa 2","estadio 2","grado 2"], respuesta: "Para una úlcera por presión en etapa (grado) II, el cuidado debe ser más activo, porque ya existe daño en la piel. El objetivo es favorecer la cicatrización, evitar infección y prevenir que progrese."},
+            {palabras: ["hacer", "tratar","etapa 3","estadio 3","grado 3"], respuesta: "Para una úlcera por presión en etapa (grado) III, el tratamiento debe ser clínico, sistemático y supervisado por personal de salud, ya que el daño es profundo y existe alto riesgo de infección. El objetivo es controlar la herida, favorecer la cicatrización y evitar complicaciones."},
+            {palabras: ["hacer", "tratar","etapa 4","estadio 4","grado 4"], respuesta: "El tratamiento de una úlcera por presión en etapa (grado) IV es complejo y especializado. Aquí el daño es muy profundo y existe alto riesgo de infección grave, por lo que siempre requiere manejo por un equipo de salud. El objetivo es controlar la infección, proteger estructuras profundas y promover la cicatrización."},
+            { palabras: ["causas","por que","origen"],
+  respuesta: "Las lesiones por presión se producen por presión prolongada sobre la piel, fricción, cizallamiento, humedad excesiva y una nutrición inadecuada." },
+
+{ palabras: ["que es","lpp","definicion"],
+  respuesta: "Una lesión por presión es un daño localizado en la piel y/o tejido subyacente, generalmente sobre una prominencia ósea, como resultado de presión prolongada." },
+
+{ palabras: ["factores","riesgo","lpp"],
+  respuesta: "Los principales factores de riesgo incluyen inmovilidad, incontinencia, desnutrición, edad avanzada y alteración del estado de conciencia." },
+  { palabras: ["prevencion","evitar","lpp"],
+  respuesta: "La prevención incluye cambios posturales frecuentes, cuidado de la piel, buena nutrición y uso de superficies especiales de apoyo." },
+
+{ palabras: ["zonas","frecuentes","lpp"],
+  respuesta: "Las zonas más frecuentes son sacro, talones, caderas, codos y omóplatos, especialmente en pacientes encamados." },
+
+{ palabras: ["cambios","posturales","frecuencia"],
+  respuesta: "Se recomienda realizar cambios posturales cada 2 horas en pacientes encamados para prevenir lesiones por presión." },
+
+{ palabras: ["higiene","piel","lpp"],
+  respuesta: "La higiene adecuada de la piel ayuda a prevenir la humedad excesiva y reduce el riesgo de lesiones por presión." },
+
+{ palabras: ["humedad","importancia","lpp"],
+  respuesta: "La humedad constante debilita la piel y favorece la aparición de lesiones por presión." },
+
+{ palabras: ["nutricion","lpp","importancia"],
+  respuesta: "Una adecuada nutrición, especialmente rica en proteínas, es fundamental para prevenir y curar las lesiones por presión." },
+
+{ palabras: ["dolor","lpp","paciente"],
+  respuesta: "Las lesiones por presión pueden causar dolor significativo y deben ser evaluadas regularmente." },
+
+{ palabras: ["evaluacion","piel","lpp"],
+  respuesta: "La evaluación diaria de la piel permite detectar lesiones por presión en etapas tempranas." },
+
+{ palabras: ["escala","braden","uso"],
+  respuesta: "La escala de Braden se utiliza para evaluar el riesgo de desarrollar lesiones por presión." },
+
+{ palabras: ["inmovilidad","lpp","relacion"],
+  respuesta: "La inmovilidad prolongada es uno de los principales factores que favorecen la aparición de lesiones por presión." },
+
+{ palabras: ["friccion","cizallamiento","lpp"],
+  respuesta: "La fricción y el cizallamiento dañan la piel y contribuyen al desarrollo de lesiones por presión." },
+
+{ palabras: ["superficies","apoyo","lpp"],
+  respuesta: "Las superficies de apoyo, como colchones antiescaras, reducen la presión sobre la piel." },
+
+{ palabras: ["educacion","cuidador","lpp"],
+  respuesta: "La educación del cuidador es clave para prevenir lesiones por presión en el hogar." },
+
+{ palabras: ["signos","iniciales","lpp"],
+  respuesta: "El enrojecimiento persistente de la piel es uno de los primeros signos de una lesión por presión." },
+
+{ palabras: ["limpieza","herida","lpp"],
+  respuesta: "La limpieza adecuada de la herida ayuda a prevenir infecciones y favorece la cicatrización." },
+
+{ palabras: ["apósitos","lpp","uso"],
+  respuesta: "Los apósitos adecuados protegen la lesión y mantienen un ambiente favorable para la curación." },
+
+{ palabras: ["infeccion","lpp","riesgo"],
+  respuesta: "Las lesiones por presión pueden infectarse si no reciben cuidados adecuados." },
+
+{ palabras: ["enfermeria","rol","lpp"],
+  respuesta: "El personal de enfermería cumple un rol fundamental en la prevención y cuidado de las lesiones por presión." },
+
+{ palabras: ["registro","lpp","seguimiento"],
+  respuesta: "El registro del tamaño y evolución de la lesión permite evaluar la efectividad del tratamiento." },
+
+{ palabras: ["dolor","manejo","lpp"],
+  respuesta: "El manejo del dolor debe ser parte integral del cuidado del paciente con lesión por presión." },
+
+{ palabras: ["paciente","encamado","lpp"],
+  respuesta: "Los pacientes encamados tienen mayor riesgo de desarrollar lesiones por presión." },
+
+{ palabras: ["incontinencia","lpp","relacion"],
+  respuesta: "La incontinencia aumenta la humedad y el riesgo de lesiones por presión." },
+
+{ palabras: ["edad","avanzada","lpp"],
+  respuesta: "La piel en personas mayores es más frágil y susceptible a lesiones por presión." },
+
+{ palabras: ["movilizacion","lpp","beneficio"],
+  respuesta: "La movilización temprana reduce el riesgo de lesiones por presión." },
+
+{ palabras: ["valoracion","riesgo","lpp"],
+  respuesta: "La valoración del riesgo permite implementar medidas preventivas oportunas." },
+
+{ palabras: ["tratamiento","lpp","general"],
+  respuesta: "El tratamiento depende de la etapa de la lesión e incluye alivio de presión y cuidado de la herida." },
+
+{ palabras: ["etapas","lpp","clasificacion"],
+  respuesta: "Las lesiones por presión se clasifican en cuatro etapas según la profundidad del daño." },
+
+{ palabras: ["apoyo","familiar","lpp"],
+  respuesta: "El apoyo familiar es importante para el cuidado continuo del paciente con LPP." },
+
+{ palabras: ["hidratacion","piel","lpp"],
+  respuesta: "La hidratación adecuada mantiene la piel sana y resistente." },
+
+{ palabras: ["reposicion","paciente","lpp"],
+  respuesta: "El reposicionamiento frecuente es una medida esencial de prevención." },
+
+{ palabras: ["observacion","diaria","lpp"],
+  respuesta: "La observación diaria permite detectar cambios tempranos en la piel." },
+
+{ palabras: ["educacion","paciente","lpp"],
+  respuesta: "Educar al paciente favorece la adherencia a las medidas preventivas." },
+
+{ palabras: ["lpp","hogar","cuidados"],
+  respuesta: "En el hogar, los cuidados deben enfocarse en higiene, cambios posturales y nutrición." },
+
+{ palabras: ["cama","limpia","lpp"],
+  respuesta: "La ropa de cama limpia y sin arrugas reduce la fricción sobre la piel." },
+
+{ palabras: ["temperatura","piel","lpp"],
+  respuesta: "El aumento de la temperatura local puede ser un signo temprano de lesión por presión." },
+
+{ palabras: ["evaluacion","continua","lpp"],
+  respuesta: "La evaluación continua permite ajustar los cuidados según la evolución del paciente." },
+
+{ palabras: ["personal","salud","lpp"],
+  respuesta: "El trabajo en equipo del personal de salud mejora el manejo de las lesiones por presión." },
+
+{ palabras: ["reposo","prolongado","lpp"],
+  respuesta: "El reposo prolongado sin cambios de posición incrementa el riesgo de LPP." },
+
+{ palabras: ["lpp","seguridad","paciente"],
+  respuesta: "El cuidado adecuado de las LPP mejora la seguridad y calidad de vida del paciente." },
+
+{ palabras: ["prevencion","hospital","lpp"],
+  respuesta: "En el hospital, la prevención de LPP es un indicador de calidad del cuidado." },
+
+{ palabras: ["autocuidado","lpp","paciente"],
+  respuesta: "Cuando es posible, el autocuidado ayuda a prevenir lesiones por presión." },
+
+{ palabras: ["seguimiento","lpp","importancia"],
+  respuesta: "El seguimiento adecuado evita complicaciones y mejora la recuperación." },
+
+{ palabras: ["calidad","vida","lpp"],
+  respuesta: "El manejo oportuno de las lesiones por presión mejora la calidad de vida del paciente." }
+
+            
         ];
 
         function cambiarSeccion(seccion) {
